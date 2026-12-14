@@ -31,3 +31,4 @@ decompiled/
 # Test / CI artifacts
 .playwright-mcp/
 *.png
+!docs/*.png
